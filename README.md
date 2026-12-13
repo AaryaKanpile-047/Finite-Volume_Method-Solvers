@@ -7,6 +7,7 @@ A growing collection of small, verified MATLAB projects on the numerical methods
 | Project | Topic | Highlights |
 |---|---|---|
 | [ODE-Time-Integration](ODE-Time-Integration) | Explicit and implicit time marching: Euler, RK2, RK4, Newton-Raphson | Verified against exact and `ode45` solutions; measured convergence orders of 1, 2 and 4; energy-drift analysis |
+| [1D-Heat-Conduction-FVM](1D-Heat-Conduction-FVM) | Steady 1-D conduction with heat generation: TDMA and Gauss-Seidel with over-relaxation | Second-order accuracy confirmed against the analytical solution; relaxation factor optimum compared with theory (1.75 vs 1.717) |
 
 More projects will be added as they are finished.
 

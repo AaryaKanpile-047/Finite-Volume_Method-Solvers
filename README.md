@@ -11,6 +11,7 @@ A growing collection of small, verified MATLAB projects on the numerical methods
 | [2D-Heat-Conduction-FVM](2D-Heat-Conduction-FVM) | Steady 2-D plate conduction: point and line-by-line SOR (TDMA), grid convergence and GCI | Observed order 1.99 on three refined grids; line-by-line needs about a third of the iterations of point SOR; checked against a direct solve and a heat balance |
 | [Lid-Driven-Cavity-SIMPLE](Lid-Driven-Cavity-SIMPLE) | Incompressible flow at Re = 100: SIMPLE, staggered grid, power-law scheme, line-by-line TDMA | Centerline velocities compared with Ghia et al. (1982); grids from 8x8 to 256x256 with observed order and GCI |
 | [POD-Flow-Past-Square-Obstacle](POD-Flow-Past-Square-Obstacle) | Proper orthogonal decomposition of unsteady flow at Re = 1000: snapshot method, mode truncation, reconstruction | Energy ranking of modes, 90 % energy truncation, orthonormality and energy-identity checks |
+| [Channel-Flow-Heat-Transfer-SIMPLE](Channel-Flow-Heat-Transfer-SIMPLE) | Developing laminar channel flow and heat transfer at Re = 200: SIMPLE, staggered grid, power-law scheme, line-by-line TDMA pressure solver | Nu, friction factor and exit velocity compared with analytical values; energy balance within 0.1 %; pressure solve made roughly 290 times cheaper |
 
 More projects will be added as they are finished.
 
